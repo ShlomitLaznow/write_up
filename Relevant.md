@@ -4,9 +4,11 @@
 
 **A Windows Server 2016 penetration testing challenge**
 
+**Source:** <font color="#FF69B4">TryHackMe</font> — <font color="#00CED1">Relevant room</font>
+
 </div>
 
-> **Challenge context:** Conduct an assessment of the provided virtual environment from the perspective of a malicious actor, following the client’s scope and restrictions.
+> <font color="#FF69B4"><strong>Challenge context:</strong></font> Conduct an assessment of the provided virtual environment from the perspective of a malicious actor, following the client’s scope and restrictions.
 
 ## <font color="#FF69B4">Scope of Work</font>
 
