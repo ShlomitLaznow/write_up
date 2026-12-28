@@ -1,4 +1,4 @@
-**Relevant**
+<h1><font color="#FF69B4">Relevant</font></h1>
 
 Penetration Testing Challenge
 
@@ -6,7 +6,7 @@ Penetration Testing Challenge
 conducted on an environment due to be released to production in seven
 days. **
 
-**<u>Scope of Work</u>**
+<h2><font color="#FF69B4"><u>Scope of Work</u></font></h2>
 
 **The client requests that an engineer conducts an assessment of the
 provided virtual environment. The client has asked that minimal
@@ -156,7 +156,7 @@ Nmap –script=vuln
 I found that there was a v<span dir="rtl">ו</span>ln attached to a cve :
 CVE-2017-0143
 
-**CVE-2017-0143** is a critical Remote Code Execution (RCE)
+**<font color="#FF69B4">CVE-2017-0143</font>** is a critical Remote Code Execution (RCE)
 vulnerability in Microsoft's **SMBv1** (Server Message Block version 1)
 protocol—best known as one of the core vulnerabilities targeted by the
 **EternalBlue** exploit (alongside **CVE-2017-0144**).
@@ -309,7 +309,7 @@ As can be seen, a flag was found 😊
 <img src="./assets-relevant/image27.png"
 style="width:5.74038in;height:6.91763in" />
 
-Important elements:
+<h2><font color="#FF69B4">Important elements:</font></h2>
 
 1.  Forbid access without identification.
 
